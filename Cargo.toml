@@ -1,0 +1,13 @@
+[package]
+name = "epubtool"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+iced = { version = "0.13", features = ["tokio"] }
+anyhow = "1.0.100"
+quick-xml = "0.38.4"
+scraper = "0.24.0"
+thiserror = "2.0.17"
+zip = "5.1.1"
+rfd = "0.16.0"
